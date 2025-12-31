@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Barbearia Premium | Corte Masculino & Estilo</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="Barbearia premium especializada em corte masculino, barba e estilo. Agende seu horário pelo WhatsApp." />
+
+  <meta name="keywords"
+        content="barbearia premium, corte masculino, barba, barbeiro, barbearia de luxo" />
+
+  <meta name="author" content="Barbearia Premium" />
+
+  <!-- Open Graph (WhatsApp / Instagram) -->
+  <meta property="og:title" content="Barbearia Premium" />
+  <meta property="og:description" content="Estilo, tradição e atitude. Agende seu horário." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517832606294-5de6c54e8b43" />
+  <meta property="og:type" content="website" />
+
+  <!-- Font otimizada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+   <div class="logo">Barbearia Premium</div>
+
+    <nav class="nav">
+     <a href="#home">Início</a>
+     <a href="#services">Serviços</a>
+     <a href="#about">Sobre</a>
+      <a href="#map">Localização</a>
+     <a href="#contact" class="btn-menu">Agendar</a>
+    </nav>
+
+   <div class="menu-mobile" id="menuMobile">☰</div>
+ </header>
+  <!-- Botão WhatsApp --><a href="https://wa.me/5599999999999"
+   class="whatsapp-float"
+   target="_blank"
+   data-tooltip="">
+  <img src="img/whatsapp.png" alt="WhatsApp" />
+</a>
+  <!-- Header / Hero -->
+  <header class="hero" id="home">
+
+  <!-- Fallback de imagem -->
+  <div class="hero-fallback"></div>
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="video/3998516-uhd_4096_2160_25fps.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Barbearia Premium</h1>
+    <p>Estilo, tradição e atitude</p>
+
+    <div class="hero-buttons">
+      <button class="btn-primary" id="btnAgendar">Agendar Horário</button>
+      <button class="btn-secondary" id="toggleTheme">Trocar Tema</button>
+    </div>
+  </div>
+
+</header>
+
+
+  <!-- Serviços -->
+  <section class="services" id="services">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+      <div class="card">Corte Masculino</div>
+      <div class="card">Barba Premium</div>
+      <div class="card">Sobrancelha</div>
+      <div class="card">Tratamento Capilar</div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="about" id="about">
+
+    <h2>Sobre a Barbearia</h2>
+    <p>
+      Somos uma barbearia moderna com essência clássica,
+      focada em oferecer uma experiência única e exclusiva.
+    </p>
+  </section>
+
+  <!-- Mapa -->
+  <section class="map" id="map">
+    <h2>Onde Estamos</h2>
+    <iframe
+     loading="lazy"
+     referrerpolicy="no-referrer-when-downgrade"
+     src="https://www.google.com/maps?q=Av%20Paulista,%201000&output=embed">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Barbearia Premium — Todos os direitos reservados</p>
+  </footer>
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js" defer></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Barbearia Premium",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av Paulista, 1000",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "01310-100",
+    "addressCountry": "BR"
+  },
+  "telephone": "+55 99 99999-9999",
+  "openingHours": "Mo-Sa 09:00-20:00",
+  "priceRange": "$$"
+}
+</script>
+  
+</body>
+</html>
